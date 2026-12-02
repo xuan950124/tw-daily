@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="台股日報"><meta name="theme-color" content="#111111"><meta http-equiv="Cache-Control" content="no-cache"><title>台股資金面日報 2026-12-02</title><style>
+body{font-family:"Microsoft JhengHei","PingFang TC",sans-serif;max-width:860px;
+margin:24px auto;padding:0 16px;background:#111;color:#e6e6e6;line-height:1.6}
+h1{border-bottom:2px solid #444;padding-bottom:8px}
+h2{margin-top:32px;color:#9cc3ff}
+table{border-collapse:collapse;width:100%;margin:8px 0}
+th,td{border:1px solid #333;padding:6px 10px}
+th{background:#1d1d1d}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:#ff5b5b}.neg{color:#2ecc71}
+blockquote{color:#999;margin:4px 0;font-size:14px}
+a{color:#9cc3ff}
+#history{display:flex;flex-wrap:wrap;gap:8px}
+#history a{padding:6px 12px;border:1px solid #333;border-radius:8px;text-decoration:none}
+#history a.on{background:#9cc3ff;color:#111}
+@media(max-width:600px){body{margin:12px auto;font-size:15px}th,td{padding:4px 6px}}
+</style></head><body><div style="text-align:right;margin-bottom:-8px"><button onclick="refresh()" style="background:#222;color:#9cc3ff;border:1px solid #444;border-radius:8px;padding:6px 14px;font-size:15px">🔄 重新整理</button></div><div id="report"><h1>台股資金面日報 2026-12-02</h1><h2>三大法人買賣超（上市）</h2><table><tr><th>法人</th><th class="r">買賣超</th></tr><tr><td>外資</td><td class="r neg">-2.67 億</td></tr><tr><td>投信</td><td class="r pos">+49.01 億</td></tr><tr><td>自營商</td><td class="r neg">-56.95 億</td></tr><tr><td>合計</td><td class="r neg">-10.61 億</td></tr></table><h3>近 5 日外資買賣超</h3><table><tr><th>日期</th><th class="r">外資(億)</th><th class="r">美元/台幣</th></tr><tr><td>2026-11-26</td><td class="r neg">-491.81</td><td class="r">32.944</td></tr><tr><td>2026-11-27</td><td class="r neg">-296.28</td><td class="r">32.934</td></tr><tr><td>2026-11-30</td><td class="r">342.87</td><td class="r">32.914</td></tr><tr><td>2026-12-01</td><td class="r">16.98</td><td class="r">32.907</td></tr><tr><td>2026-12-02</td><td class="r neg">-2.67</td><td class="r">32.962</td></tr></table><h2>台指期 三大法人</h2><table><tr><th>法人</th><th class="r">當日交易淨口數</th><th class="r">未平倉淨口數</th></tr><tr><td>自營商</td><td class="r neg">-40</td><td class="r neg">-4,141</td></tr><tr><td>投信</td><td class="r neg">-1,862</td><td class="r pos">+104,449</td></tr><tr><td>外資</td><td class="r pos">+2,503</td><td class="r neg">-108,075</td></tr></table><blockquote>未平倉淨口數為正 = 偏多，為負 = 偏空</blockquote><h2>匯率與行情</h2><table><tr><th>項目</th><th class="r">收盤</th><th class="r">漲跌</th><th>資料日</th></tr><tr><td>美元/台幣</td><td class="r">32.962</td><td class="r pos">+0.27%</td><td>12/02</td></tr><tr><td>台股加權指數</td><td class="r">41,540.039</td><td class="r pos">+1.02%</td><td>12/01</td></tr><tr><td>台積電</td><td class="r">2,310.000</td><td class="r pos">+1.32%</td><td>12/02</td></tr><tr><td>美元指數</td><td class="r">104.694</td><td class="r neg">-0.02%</td><td>12/02</td></tr><tr><td>費城半導體</td><td class="r">9,883.190</td><td class="r pos">+4.71%</td><td>12/01</td></tr><tr><td>那斯達克</td><td class="r">24,800.051</td><td class="r pos">+1.31%</td><td>12/01</td></tr><tr><td>輝達</td><td class="r">156.670</td><td class="r pos">+2.70%</td><td>12/01</td></tr><tr><td>台積電ADR</td><td class="r">378.320</td><td class="r pos">+3.54%</td><td>12/01</td></tr></table><blockquote>美股資料日為美國時間，通常是台灣日期的前一天</blockquote><h2>簡單判讀</h2><p>外資<b>賣超</b>、台幣<b>貶值</b>、外資期貨整體<b>偏空</b>（當日加碼多單/減空單）</p><p><i>僅為數據整理，不構成投資建議。</i></p></div><script>
+const loadedAt = Date.now();
+function refresh(){ location.replace(location.pathname + '?t=' + Date.now()); }
+document.addEventListener('visibilitychange', function(){
+  if (document.visibilityState === 'visible' && Date.now() - loadedAt > 5*60*1000) refresh();
+});
+</script></body></html>
